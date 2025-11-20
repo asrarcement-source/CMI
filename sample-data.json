@@ -1,0 +1,199 @@
+{
+  "materials": [
+    {
+      "id": "mat-lentils",
+      "name": "Lentils 10mm",
+      "type": "coarse",
+      "sg": 2.65,
+      "costPerTon": 8.0,
+      "passing": {
+        "37.5": 100,
+        "25": 100,
+        "20": 95,
+        "14": 45,
+        "10": 10,
+        "4.75": 0,
+        "2.36": 0,
+        "1.18": 0,
+        "0.60": 0,
+        "0.30": 0,
+        "0.15": 0
+      }
+    },
+    {
+      "id": "mat-beans",
+      "name": "Beans 20mm",
+      "type": "coarse",
+      "sg": 2.65,
+      "costPerTon": 7.5,
+      "passing": {
+        "37.5": 100,
+        "25": 95,
+        "20": 80,
+        "14": 55,
+        "10": 20,
+        "4.75": 5,
+        "2.36": 0,
+        "1.18": 0,
+        "0.60": 0,
+        "0.30": 0,
+        "0.15": 0
+      }
+    },
+    {
+      "id": "mat-dune",
+      "name": "Dune Sand",
+      "type": "fine",
+      "sg": 2.60,
+      "costPerTon": 6.0,
+      "passing": {
+        "37.5": 100,
+        "25": 100,
+        "20": 100,
+        "14": 100,
+        "10": 100,
+        "4.75": 100,
+        "2.36": 95,
+        "1.18": 80,
+        "0.60": 60,
+        "0.30": 30,
+        "0.15": 10
+      }
+    },
+    {
+      "id": "mat-crusher",
+      "name": "Crusher Sand",
+      "type": "fine",
+      "sg": 2.55,
+      "costPerTon": 5.5,
+      "passing": {
+        "37.5": 100,
+        "25": 100,
+        "20": 100,
+        "14": 100,
+        "10": 100,
+        "4.75": 100,
+        "2.36": 80,
+        "1.18": 50,
+        "0.60": 30,
+        "0.30": 10,
+        "0.15": 5
+      }
+    }
+  ],
+  "brains": {
+    "SCC_SAMPLE": {
+      "brainCode": "SCC_SAMPLE",
+      "createdAt": "2025-01-01T00:00:00Z",
+      "mixes": [
+        {
+          "mixId": "mix1",
+          "brainCode": "SCC_SAMPLE",
+          "cementContent": 400,
+          "binderType": "OPC",
+          "wOverB": 0.38,
+          "pasteVolume": 0.35,
+          "packingIndex": 0.88,
+          "maxAggSize": 16,
+          "minAggSize": 0.15,
+          "spType": "PCE",
+          "spDosage": 0.8,
+          "slump": 230,
+          "f2d": 25,
+          "f7d": 35,
+          "f28d": 50,
+          "f90d": 60,
+          "pMix": [
+            { "d": 37.5, "P": 100 },
+            { "d": 25, "P": 98 },
+            { "d": 20, "P": 90 },
+            { "d": 14, "P": 60 },
+            { "d": 10, "P": 30 },
+            { "d": 4.75, "P": 10 },
+            { "d": 2.36, "P": 5 },
+            { "d": 1.18, "P": 2 },
+            { "d": 0.6, "P": 1 },
+            { "d": 0.3, "P": 0.5 },
+            { "d": 0.15, "P": 0.2 }
+          ],
+          "dMin": 0.15,
+          "dMax": 16
+        },
+        {
+          "mixId": "mix2",
+          "brainCode": "SCC_SAMPLE",
+          "cementContent": 380,
+          "binderType": "OPC",
+          "wOverB": 0.40,
+          "pasteVolume": 0.34,
+          "packingIndex": 0.87,
+          "maxAggSize": 16,
+          "minAggSize": 0.15,
+          "spType": "PCE",
+          "spDosage": 0.7,
+          "slump": 220,
+          "f2d": 23,
+          "f7d": 33,
+          "f28d": 48,
+          "f90d": 58,
+          "pMix": [
+            { "d": 37.5, "P": 100 },
+            { "d": 25, "P": 97 },
+            { "d": 20, "P": 88 },
+            { "d": 14, "P": 55 },
+            { "d": 10, "P": 28 },
+            { "d": 4.75, "P": 12 },
+            { "d": 2.36, "P": 6 },
+            { "d": 1.18, "P": 3 },
+            { "d": 0.6, "P": 1 },
+            { "d": 0.3, "P": 0.5 },
+            { "d": 0.15, "P": 0.2 }
+          ],
+          "dMin": 0.15,
+          "dMax": 16
+        },
+        {
+          "mixId": "mix3",
+          "brainCode": "SCC_SAMPLE",
+          "cementContent": 420,
+          "binderType": "OPC",
+          "wOverB": 0.36,
+          "pasteVolume": 0.36,
+          "packingIndex": 0.89,
+          "maxAggSize": 16,
+          "minAggSize": 0.15,
+          "spType": "PCE",
+          "spDosage": 0.9,
+          "slump": 240,
+          "f2d": 26,
+          "f7d": 37,
+          "f28d": 52,
+          "f90d": 62,
+          "pMix": [
+            { "d": 37.5, "P": 100 },
+            { "d": 25, "P": 99 },
+            { "d": 20, "P": 91 },
+            { "d": 14, "P": 65 },
+            { "d": 10, "P": 32 },
+            { "d": 4.75, "P": 14 },
+            { "d": 2.36, "P": 7 },
+            { "d": 1.18, "P": 3 },
+            { "d": 0.6, "P": 1.5 },
+            { "d": 0.3, "P": 0.7 },
+            { "d": 0.15, "P": 0.3 }
+          ],
+          "dMin": 0.15,
+          "dMax": 16
+        }
+      ],
+      "qProfile": null,
+      "slumpModel": null,
+      "strengthModel": null
+    }
+  },
+  "settings": {
+    "concreteType": "scc",
+    "dMax": 16,
+    "dMin": 0.15
+  }
+}

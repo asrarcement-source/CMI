@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMI – Concrete Mix Intelligence | Secret Cement Edition</title>
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header with logo and title -->
+  <header class="app-header">
+    <div class="logo-title">
+      <img src="assets/secret-cement-logo.svg" alt="Secret Cement Logo" class="logo" />
+      <div class="title-group">
+        <h1 data-i18n-key="appTitle">Concrete Mix Intelligence (CMI)</h1>
+        <p class="subtitle" data-i18n-key="appTagline">Secret Cement Edition</p>
+      </div>
+    </div>
+    <!-- Language toggle -->
+    <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">EN / عربي</button>
+  </header>
+
+  <!-- Status ribbon -->
+  <div id="status-ribbon" class="status-ribbon">
+    <span id="status-brain">Brain: <em>none</em></span>
+    <span id="status-mixes">Mixes: 0</span>
+    <span id="status-calibrated">Calibrated: <em>no</em></span>
+  </div>
+
+  <!-- Main content will be inserted by ui.js -->
+  <main id="app-root"></main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <p class="footer-text">
+      <span data-i18n-key="preparedBy">Prepared by</span>:
+      Mr. Fadi M. Darwesh – QC &amp; R &amp; D Specialist ·
+      <a href="mailto:asrar.cement@gmail.com">asrar.cement@gmail.com</a>
+    </p>
+  </footer>
+
+  <!-- JavaScript modules -->
+  <!-- Load sample data ahead of other scripts so SAMPLE_DATA is available -->
+  <script src="sample-data.js"></script>
+  <script src="engine.js"></script>
+  <script src="optimizer.js"></script>
+  <script src="storage.js"></script>
+  <script src="brain.js"></script>
+  <script src="i18n.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>
